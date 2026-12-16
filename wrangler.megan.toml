@@ -1,0 +1,18 @@
+name = "megan-attendance"
+account_id = "a7232073a0ec991779acd2f5532d76de"
+main = "src/index.ts"
+compatibility_date = "2026-11-16"
+workers_dev = true
+preview_urls = false
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*", "/downloads/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "megan-attendance"
+database_id = "d0d2bef5-8e59-4887-816f-baa06b74dd57"
+migrations_dir = "migrations"
